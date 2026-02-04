@@ -1,0 +1,121 @@
+.left {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  align-items: start;
+  margin-left: 50px;
+  width: 330px;
+  height: 930px;
+  div {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: start;
+    width: 205px;
+    gap: 20px;
+    ul {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: 20px;
+      cursor: pointer;
+      li {
+        font-family: Poppins;
+        font-weight: 400;
+        font-style: Regular;
+        font-size: 20px;
+        line-height: 100%;
+        letter-spacing: 0%;
+        color: #fff;
+      }
+    }
+    h2 {
+      font-family: Poppins;
+      font-weight: 600;
+      font-style: SemiBold;
+      font-size: 32px;
+      line-height: 100%;
+      letter-spacing: 0%;
+      cursor: pointer;
+      color: #fff;
+    }
+  }
+}
+// .products {
+//   display: flex;
+//   flex-wrap: wrap;
+//   justify-content: space-between;
+//   border: 1px solid #000;
+//   width: 1280px;
+// }
+
+.product_card {
+  width: 385px;
+  height: 367px;
+  border-radius: 10px;
+  padding: 10px;
+  border-width: 4px;
+  background-color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: start;
+  align-items: center;
+  gap: 10px;
+  h4 {
+    font-family: Poppins;
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 16px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: center;
+    color: #212529;
+  }
+  p {
+    font-family: Poppins;
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 24px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: center;
+    color: #212529;
+  }
+  img {
+    width: 235px;
+    height: 235px;
+  }
+  button {
+    width: 144px;
+    height: 44px;
+    gap: 10px;
+    border-radius: 10px;
+    background-color: #6c757d;
+    font-family: Poppins;
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 16px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    text-align: center;
+    color: #f8f9fa;
+    border: none;
+    cursor: pointer;
+  }
+}
+.line2 {
+  width: 20px;
+  height: 1900px;
+  background-color: #d9d9d9;
+  position: absolute;
+  left: 28%;
+}
+.right {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 40px;
+  align-items: center;
+  width: 910px;
+  margin-left: 550px;
+  margin-top: -850px;
+}
